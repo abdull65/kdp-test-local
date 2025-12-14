@@ -1,0 +1,277 @@
+/* ================= Global Styles ================= */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Poppins', sans-serif;
+  background: linear-gradient(135deg, #e0f2fe, #f0f9ff);
+  margin: 0;
+  padding: 0;
+  color: #1f2937;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.container {
+  max-width: 600px;
+  height: 100vh;
+  margin: auto;
+  padding: 25px 10px;
+  background: white;
+  border-radius: 12px;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.1);
+}
+
+h1, h2 {
+  color: #1e3a8a;
+}
+
+/* ================= Landing Page ================= */
+.landing-hero {
+  height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(135deg, #3b82f6, #1e3a8a);
+  color: white;
+  text-align: center;
+  padding: 0 20px;
+}
+
+.landing-content {
+  max-width: 600px;
+}
+
+.landing-content h1 {
+  font-size: 42px;
+  font-weight: 700;
+  margin-bottom: 20px;
+}
+
+.landing-content p {
+  font-size: 18px;
+  margin-bottom: 30px;
+  line-height: 1.5;
+}
+
+.start-button {
+  background: linear-gradient(to right, #ffffff, #e0f2fe);
+  color: #1e3a8a;
+  font-weight: 600;
+  font-size: 18px;
+  padding: 15px 35px;
+  border: none;
+  border-radius: 30px;
+  cursor: pointer;
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.start-button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 20px rgba(0,0,0,0.25);
+}
+
+/* ================= Quiz Page ================= */
+.quiz-page {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.question-card {
+  flex: 1;
+  padding: 20px 0;
+  background: #ffffff;
+  border-radius: 12px;
+  /* box-shadow: 0 6px 18px rgba(0,0,0,0.08); */
+  margin-bottom: 20px;
+}
+
+/* Progress Bar */
+.progress-bar {
+  height: 8px;
+  background: #e5e7eb;
+  border-radius: 4px;
+  margin-bottom: 20px;
+  overflow: hidden;
+}
+
+.progress-bar-inner {
+  height: 100%;
+  background: linear-gradient(to right, #3b82f6, #1e3a8a);
+  width: 0%;
+  transition: width 0.3s ease;
+}
+
+/* Options Buttons */
+.options button {
+  display: block;
+  width: 100%;
+  text-align: left;
+  margin-bottom: 12px;
+  padding: 12px;
+  font-size: 16px;
+}
+
+button {
+  background: linear-gradient(to right, #1e3a8a, #3b82f6);
+  color: white;
+  border: none;
+  padding: 12px 25px;
+  margin: 10px 0;
+  border-radius: 25px;
+  cursor: pointer;
+  font-weight: 600;
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.2);
+}
+
+button.selected {
+  background: #60a5fa;
+  color: white;
+}
+
+/* Pagination */
+.pagination {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 25px;
+}
+
+/* ================= Result Page ================= */
+.score-badge {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.score-badge h1 {
+  font-size: 28px;
+  color: #1e3a8a;
+}
+
+.score-badge p {
+  font-size: 22px;
+  font-weight: 700;
+}
+
+.review-section {
+  margin-bottom: 30px;
+}
+
+.review-card {
+  background: #ffffff;
+  border-radius: 12px;
+  box-shadow: 0 6px 18px rgba(0,0,0,0.08);
+  margin-bottom: 15px;
+  cursor: pointer;
+  transition: transform 0.2s;
+}
+
+.review-card:hover {
+  transform: translateY(-2px);
+}
+
+.review-header {
+  display: flex;
+  justify-content: space-between;
+  padding: 15px 20px;
+  font-weight: 600;
+}
+
+.review-body {
+  padding: 10px 20px 20px 20px;
+  border-top: 1px solid #e5e7eb;
+}
+
+.review-card.correct {
+  border-left: 5px solid #10b981; /* green */
+}
+
+.review-card.wrong {
+  border-left: 5px solid #ef4444; /* red */
+}
+
+.retake-button {
+  display: block;
+  margin: 0 auto;
+  padding: 14px 28px;
+  border-radius: 25px;
+  background: linear-gradient(to right, #1e3a8a, #3b82f6);
+  color: white;
+  font-weight: 600;
+  font-size: 16px;
+  border: none;
+  cursor: pointer;
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.retake-button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 18px rgba(0,0,0,0.2);
+}
+
+/* ================= Lists ================= */
+ul {
+  list-style: none;
+  padding: 0;
+}
+
+ul li {
+  background: #f3f4f6;
+  padding: 12px 15px;
+  border-radius: 8px;
+  margin-bottom: 10px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.05);
+}
+
+.correct {
+  background-color: #d1fae5;
+  border-left: 6px solid #10b981;
+}
+
+.modal-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0,0,0,0.5);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 1000;
+}
+
+.modal-content {
+  background: white;
+  padding: 25px 20px;
+  border-radius: 12px;
+  max-width: 400px;
+  width: 100%;
+  text-align: center;
+}
+
+.modal-content input {
+  width: 80%;
+  padding: 10px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  margin-top: 10px;
+}
+
+.test-list {
+  margin-top: 40px;
+}
+
+.select-button {
+  width: 100%;
+  text-align: left;
+}

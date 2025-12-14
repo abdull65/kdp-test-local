@@ -1,0 +1,248 @@
+{
+  "1": [
+    {
+      "question": "What does KDP stand for?",
+      "options": {
+        "A": "Kindle Direct Publishing",
+        "B": "Knowledge Data Platform",
+        "C": "Kindle Digital Production",
+        "D": "Key Document Processing"
+      },
+      "answer": "A"
+    },
+    {
+      "question": "Does KDP require an ISBN for ebooks?",
+      "options": {
+        "A": "Yes, always",
+        "B": "No, ebooks do not require an ISBN",
+        "C": "Only for books under 50 pages",
+        "D": "Only for color ebooks"
+      },
+      "answer": "B"
+    },
+    {
+      "question": "What is KDP Select?",
+      "options": {
+        "A": "A paid advertising subscription",
+        "B": "A program that gives exclusive distribution to Amazon",
+        "C": "A cover design tool",
+        "D": "A formatting service"
+      },
+      "answer": "B"
+    },
+    {
+      "question": "How long is the KDP Select exclusivity period?",
+      "options": {
+        "A": "15 days",
+        "B": "30 days",
+        "C": "60 days",
+        "D": "90 days"
+      },
+      "answer": "D"
+    },
+    {
+      "question": "Which KDP feature allows readers to sample your book?",
+      "options": {
+        "A": "Look Inside",
+        "B": "Quick View",
+        "C": "Open Preview",
+        "D": "Book Peek"
+      },
+      "answer": "A"
+    },
+    {
+      "question": "Which of these is required when publishing on KDP?",
+      "options": {
+        "A": "Book title",
+        "B": "Paid ISBN",
+        "C": "Marketing plan",
+        "D": "Social media account"
+      },
+      "answer": "A"
+    },
+    {
+      "question": "Which platform does KDP integrate for advertising?",
+      "options": {
+        "A": "TikTok Ads",
+        "B": "Google Ads",
+        "C": "Amazon Ads",
+        "D": "Facebook Ads"
+      },
+      "answer": "C"
+    },
+    {
+      "question": "What is the purpose of keywords in KDP publishing?",
+      "options": {
+        "A": "To set the book price",
+        "B": "To help readers find your book",
+        "C": "To choose paper type",
+        "D": "To generate a free ISBN"
+      },
+      "answer": "B"
+    }
+  ],
+  "2": [
+    {
+      "question": "Which file format does KDP recommend for ebook uploads?",
+      "options": {
+        "A": "EPUB",
+        "B": "PSD",
+        "C": "PNG",
+        "D": "MP4"
+      },
+      "answer": "A"
+    },
+    {
+      "question": "Which tool helps authors check ebook formatting before publishing?",
+      "options": {
+        "A": "Kindle Previewer",
+        "B": "Adobe Illustrator",
+        "C": "MS Paint",
+        "D": "Canva Exporter"
+      },
+      "answer": "A"
+    },
+    {
+      "question": "Which royalty rates does KDP offer for ebooks?",
+      "options": {
+        "A": "10% or 20%",
+        "B": "35% or 70%",
+        "C": "50% or 90%",
+        "D": "100% only"
+      },
+      "answer": "B"
+    },
+    {
+      "question": "Which trim size is commonly used for KDP paperbacks?",
+      "options": {
+        "A": "5 x 8 inches",
+        "B": "1 x 2 inches",
+        "C": "10 x 20 inches",
+        "D": "15 x 5 inches"
+      },
+      "answer": "A"
+    },
+    {
+      "question": "What color mode should interior PDFs be exported in for KDP?",
+      "options": {
+        "A": "RGB",
+        "B": "CMYK or Grayscale",
+        "C": "Indexed",
+        "D": "Spot Color Only"
+      },
+      "answer": "B"
+    },
+    {
+      "question": "Which type of content is not allowed on KDP?",
+      "options": {
+        "A": "Original poetry",
+        "B": "Public domain books with added value",
+        "C": "Duplicate or plagiarized content",
+        "D": "Non-fiction tutorials"
+      },
+      "answer": "C"
+    },
+    {
+      "question": "Which binding option does KDP offer for paperbacks?",
+      "options": {
+        "A": "Spiral binding",
+        "B": "Perfect binding",
+        "C": "Staple binding",
+        "D": "Case laminate binding only"
+      },
+      "answer": "B"
+    },
+    {
+      "question": "Which paper options does KDP provide for paperbacks?",
+      "options": {
+        "A": "Only glossy",
+        "B": "Only matte",
+        "C": "White, cream, and color",
+        "D": "Metallic and textured"
+      },
+      "answer": "C"
+    }
+  ],
+  "3": [
+    {
+      "question": "Which file type is required for paperback interiors?",
+      "options": {
+        "A": "PDF",
+        "B": "JPG",
+        "C": "MP3",
+        "D": "HTML"
+      },
+      "answer": "A"
+    },
+    {
+      "question": "Which pricing option gives access to the 70% royalty rate?",
+      "options": {
+        "A": "Setting a price below $0.99",
+        "B": "Setting a price between $2.99 and $9.99",
+        "C": "Setting any price above $20",
+        "D": "Publishing only paperback"
+      },
+      "answer": "B"
+    },
+    {
+      "question": "KDP allows you to publish books in which formats?",
+      "options": {
+        "A": "Ebooks, Paperbacks, and Hardcovers",
+        "B": "Only ebooks",
+        "C": "Only hardcovers",
+        "D": "Only magazines"
+      },
+      "answer": "A"
+    },
+    {
+      "question": "What is the maximum file size for a KDP ebook?",
+      "options": {
+        "A": "50 MB",
+        "B": "100 MB",
+        "C": "200 MB",
+        "D": "650 MB"
+      },
+      "answer": "D"
+    },
+    {
+      "question": "Which cover finish does KDP offer?",
+      "options": {
+        "A": "Glossy and Matte",
+        "B": "Gold foil only",
+        "C": "Leather",
+        "D": "Fabric"
+      },
+      "answer": "A"
+    },
+    {
+      "question": "What does KDP provide for authors who don't have their own ISBN?",
+      "options": {
+        "A": "A discount voucher",
+        "B": "A free KDP ISBN",
+        "C": "A cover template",
+        "D": "A free editor"
+      },
+      "answer": "B"
+    },
+    {
+      "question": "How long does KDP typically take to publish an ebook after approval?",
+      "options": {
+        "A": "Within 1 hour",
+        "B": "Within 72 hours",
+        "C": "1 week",
+        "D": "30 days"
+      },
+      "answer": "B"
+    },
+    {
+      "question": "Which KDP feature allows authors to track book sales?",
+      "options": {
+        "A": "KDP Reports",
+        "B": "Sales Tracker Pro",
+        "C": "BookScan",
+        "D": "Royalty Maker"
+      },
+      "answer": "A"
+    }
+  ]
+}
